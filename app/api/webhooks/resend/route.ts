@@ -6,7 +6,8 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 /**
- * Resend delivery webhook (register at https://sirotech.co.ke/api/webhooks/resend).
+ * Resend delivery webhook (register at https://www.sirotech.co.ke/api/webhooks/resend — must be www:
+ * the apex 308-redirects and webhook senders do not follow redirects).
  * Verifies the Svix signature with RESEND_WEBHOOK_SECRET (whsec_…), then updates
  * email_logs.status by provider id: DELIVERED | BOUNCED | COMPLAINED | DELAYED.
  */
